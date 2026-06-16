@@ -29,7 +29,7 @@ class MainApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'WebView App',
       theme: ThemeData(colorScheme: ColorScheme.fromSwatch(primarySwatch: Colors.blue).copyWith(background: Colors.white)),
-      home: const WebViewScreen(url: 'https://login.zomrahub.com/'),
+      home: const WebViewScreen(url: 'https://earnest-mochi-890a73.netlify.app/'),
     );
   }
-}
+} 
